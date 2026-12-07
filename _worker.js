@@ -2340,9 +2340,11 @@ var worker_default = {
     if (url.pathname.startsWith("/_secure/")) {
       return new Response("Not found", { status: 404 });
     }
-    const REMOVED_POSTS = /* @__PURE__ */ new Set([
-      "/posts/math-enrichment-vs-tutoring-which-does-your-child-actually-need"
-    ]);
+    // Legacy article slug (reported as 404 in Search Console) -> replacement article
+    if (url.pathname === "/posts/math-enrichment-vs-tutoring-which-does-your-child-actually-need") {
+      return Response.redirect("https://www.schoolofmath.us/posts/enrichment-vs-tutoring-nyc-uws", 301);
+    }
+    const REMOVED_POSTS = /* @__PURE__ */ new Set([]);
     if (REMOVED_POSTS.has(url.pathname)) {
       return new Response(
         `<!doctype html><html><head><meta charset="utf-8"><title>Post removed | School of Math</title><meta name="robots" content="noindex"></head><body style="font-family:system-ui;max-width:560px;margin:80px auto;padding:0 20px;color:#0a3a5f"><h1>This post has been removed.</h1><p>The article you're looking for is no longer available. Visit our <a href="/blog" style="color:#d4a548">blog index</a> or our <a href="/" style="color:#d4a548">home page</a>.</p></body></html>`,
