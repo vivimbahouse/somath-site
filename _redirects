@@ -46,3 +46,5 @@
 # so Stripe Dashboard links, product feeds, and any external mentions resolve.
 /courses/sat-math-prep   /courses/sat-math 301
 
+# Legacy article slug reported as 404 in Google Search Console
+/posts/math-enrichment-vs-tutoring-which-does-your-child-actually-need /posts/enrichment-vs-tutoring-nyc-uws 301
