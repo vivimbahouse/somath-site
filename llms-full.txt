@@ -39,6 +39,7 @@ For the curated overview, see [llms.txt](https://www.schoolofmath.us/llms.txt).
 
 ## SOMATH essays
 
+- [Private Math Tutor or Small Math Class: Which Works Better?](https://www.schoolofmath.us/posts/private-math-tutor-vs-small-math-class-nyc): Compare private math tutoring and small classes on Manhattan’s Upper West Side with sample lessons, a cost comparison and a four-week progress check.
 - [Is Your Child Ready for Advanced Math? A Guide for Manhattan Parents](https://www.schoolofmath.us/posts/advanced-math-readiness-manhattan-parents): Try a 24-tile challenge at home, learn what to ask your child’s teacher and compare math enrichment, acceleration and competition math on the Upper West Side.
 - [Where to Take Math Classes on the Upper West Side in 2027](https://www.schoolofmath.us/posts/where-to-take-math-classes-upper-west-side-2027): Compare Upper West Side math classes by grade, cost and schedule. Find small groups on West 79th Street, free homework help and a math placement evaluation.
 - [Is Your Child Ready for Pre-Algebra? Try These Three Problems Together](https://www.schoolofmath.us/posts/pre-algebra-readiness-upper-west-side): Try three problems on fractions, ratios and equations, then use your child’s explanations to choose a math class on Manhattan’s Upper West Side.
