@@ -2352,6 +2352,48 @@ var worker_default = {
       );
     }
     const assetResp = await env.ASSETS.fetch(request);
+    // Safari probes the MP4 with bytes=0-1. Workers Assets may return a full 200.
+    if (url.pathname === "/assets/hero.mp4" && assetResp.status === 200 &&
+        assetResp.headers.get("Content-Type")?.startsWith("video/mp4")) {
+      const headers = new Headers(assetResp.headers);
+      headers.set("Accept-Ranges", "bytes");
+      headers.set("Cache-Control", "public, max-age=31536000, immutable");
+      const size = Number(headers.get("Content-Length"));
+      const range = /^bytes=(\d*)-(\d*)$/i.exec(request.headers.get("Range") || "");
+      const validator = request.headers.get("If-Range");
+      if (request.method === "GET" && size > 0 && range && (range[1] || range[2]) &&
+          (!validator || validator === headers.get("ETag") || validator === headers.get("Last-Modified"))) {
+        const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
+        const end = range[1] && range[2] ? Math.min(size - 1, Number(range[2])) : size - 1;
+        if (start > end) {
+          await assetResp.body.cancel();
+          headers.delete("Content-Length");
+          headers.set("Content-Range", "bytes */" + size);
+          return new Response(null, { status: 416, headers });
+        }
+        headers.set("Content-Range", "bytes " + start + "-" + end + "/" + size);
+        headers.set("Content-Length", String(end - start + 1));
+        if (start === 0 && end === size - 1) {
+          return new Response(assetResp.body, { status: 206, headers });
+        }
+        // Stop reading as soon as the requested bytes are available.
+        const bytes = new Uint8Array(end - start + 1);
+        const reader = assetResp.body.getReader();
+        let offset = 0;
+        while (offset <= end) {
+          const { value, done } = await reader.read();
+          if (done) throw new Error("Truncated hero video");
+          if (offset + value.length > start) {
+            bytes.set(value.subarray(Math.max(0, start - offset), end + 1 - offset),
+                      Math.max(0, offset - start));
+          }
+          offset += value.length;
+        }
+        await reader.cancel();
+        return new Response(bytes, { status: 206, headers });
+      }
+      return new Response(assetResp.body, { headers });
+    }
     // Long-cache truly immutable static assets — images, fonts, video
     // NOTE: root .js and .css files (partials.js, styles.css, etc.) are NOT immutable
     // because they hold site-wide content like the announcement banner. Give them

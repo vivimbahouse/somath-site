@@ -296,15 +296,30 @@
             </span>
           </div>
         </div>
-        <div class="hero__art hero__art--video" aria-hidden="true">
+        <div class="hero__art hero__art--video">
           <video
             class="hero__video"
-            src="/assets/hero.mp4"
+            src="/assets/hero.mp4?v=2"
             poster="/assets/hero-poster.jpg"
-            autoplay muted loop playsinline preload="metadata"
+            autoplay muted loop playsinline preload="auto"
             aria-label="Inside School of Math — Upper West Side classroom"
           ></video>
           <div class="hero__video-tint"></div>
+          <button hidden type="button" class="hero__play" style="position:absolute;inset:0;margin:auto;width:fit-content;height:fit-content;padding:12px 22px;border:0;border-radius:30px;background:#1a4233;color:white;font:inherit;cursor:pointer">Play video</button>
+          <script>
+            (() => {
+              const video = document.querySelector('.hero__video');
+              const play = document.querySelector('.hero__play');
+              video.muted = true;
+              video.playsInline = true;
+              video.addEventListener('playing', () => { play.hidden = true; });
+              function start() {
+                video.play().catch(() => { play.hidden = !video.paused; });
+              }
+              play.addEventListener('click', start);
+              start();
+            })();
+          </script>
         </div>
       </div>
     </section>
