@@ -2358,21 +2358,25 @@ var worker_default = {
       const headers = new Headers(assetResp.headers);
       headers.set("Accept-Ranges", "bytes");
       headers.set("Cache-Control", "public, max-age=31536000, immutable");
-      const size = Number(headers.get("Content-Length"));
+      let size = Number(headers.get("Content-Length"));
       const range = /^bytes=(\d*)-(\d*)$/i.exec(request.headers.get("Range") || "");
       const validator = request.headers.get("If-Range");
-      if (request.method === "GET" && size > 0 && range && (range[1] || range[2]) &&
+      if (request.method === "GET" && range && (range[1] || range[2]) &&
           (!validator || validator === headers.get("ETag") || validator === headers.get("Last-Modified"))) {
+        // The assets binding can omit Content-Length even when the final edge response has it.
+        const full = size > 0 ? null : await assetResp.arrayBuffer();
+        if (full) size = full.byteLength;
         const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
         const end = range[1] && range[2] ? Math.min(size - 1, Number(range[2])) : size - 1;
         if (start > end) {
-          await assetResp.body.cancel();
+          if (!full) await assetResp.body.cancel();
           headers.delete("Content-Length");
           headers.set("Content-Range", "bytes */" + size);
           return new Response(null, { status: 416, headers });
         }
         headers.set("Content-Range", "bytes " + start + "-" + end + "/" + size);
         headers.set("Content-Length", String(end - start + 1));
+        if (full) return new Response(new Uint8Array(full, start, end - start + 1), { status: 206, headers });
         if (start === 0 && end === size - 1) {
           return new Response(assetResp.body, { status: 206, headers });
         }
