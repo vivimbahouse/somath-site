@@ -568,13 +568,13 @@ var PRE_ENROLL_TERMS = {
 };
 // Weekends offers a subset of courses with course-specific minutes and a fixed weekday label.
 var WEEKENDS_OFFERINGS = {
-  "sat-math":   { mins: 120, dayLabel: "Sundays", time: "5:00\u20137:00 PM" },
-  "shsat-prep": { mins: 120, dayLabel: "Saturdays", time: "5:00\u20137:00 PM" },
+  "sat-math":   { mins: 120, dayLabel: "Sundays", time: "4:30\u20136:30 PM" },
+  "shsat-prep": { mins: 120, dayLabel: "Saturdays", time: "4:30\u20136:30 PM" },
   // dayLabel is the FIXED label for single-day courses; null when course offers a choice (see WEEKENDS_DAY_CHOICES).
-  "little-newtons":               { mins: 60, dayLabel: null, time: "Sat/Sun 10:00\u201311:00 AM" },
-  "kid-einsteins":                { mins: 90, dayLabel: null, time: "Sat/Sun 11:00 AM\u201312:30 PM" },
-  "young-fermats-prealgebra":     { mins: 120, dayLabel: null, time: "Sat 1:00\u20133:00 PM; Sun 3:00\u20135:00 PM" },
-  "young-fermats-algebra-ignite": { mins: 120, dayLabel: null, time: "Sat 3:00\u20135:00 PM; Sun 1:00\u20133:00 PM" },
+  "little-newtons":               { mins: 60, dayLabel: null, time: "Sat/Sun 9:00\u201310:00 AM" },
+  "kid-einsteins":                { mins: 90, dayLabel: null, time: "Sat/Sun 10:00\u201311:30 AM" },
+  "young-fermats-prealgebra":     { mins: 120, dayLabel: null, time: "Sat/Sun 2:30\u20134:30 PM" },
+  "young-fermats-algebra-ignite": { mins: 120, dayLabel: null, time: "Sat/Sun 12:30\u20132:30 PM" },
   "young-fermats-algebra-ii":     { mins: 120, dayLabel: "Tuesdays",  time: "6:15\u20138:15 PM" }
 };
 var WEEKENDS_DAY_CHOICES = {
@@ -918,16 +918,16 @@ var COURSE_DESCRIPTIONS = {
 
 var COURSE_SCHEDULES = {
   "tao-titans": [{d:"Friday",t:"4:00 – 6:00 PM",effectiveUntil:"2026-10-30"}],
-  "little-newtons":                [{d:"Tuesday",t:"3:15 \u2013 4:15 PM"},{d:"Wednesday",t:"3:15 \u2013 4:15 PM"},{d:"Saturday",t:"10:00 \u2013 11:00 AM",effectiveFrom:"2026-11-28",previousTime:"11:30 AM \u2013 12:30 PM"},{d:"Sunday",t:"10:00 \u2013 11:00 AM"},{d:"Friday",t:"3:15 \u2013 4:15 PM",effectiveFrom:"2026-10-30",effectiveUntil:"2026-11-27"}],
-  "kid-einsteins":                 [{d:"Monday",t:"3:30 \u2013 5:00 PM"},{d:"Thursday",t:"3:30 \u2013 5:00 PM"},{d:"Saturday",t:"11:00 AM \u2013 12:30 PM",effectiveFrom:"2026-11-28",previousTime:"10:00 \u2013 11:30 AM"},{d:"Sunday",t:"11:00 AM \u2013 12:30 PM"},{d:"Friday",t:"4:15 \u2013 5:45 PM",effectiveFrom:"2026-10-30",effectiveUntil:"2026-11-27"},{d:"Friday",t:"3:30 \u2013 5:00 PM",effectiveFrom:"2026-11-27"}],
-  "young-fermats-prealgebra":      [{d:"Monday",t:"5:00 \u2013 7:00 PM"},{d:"Tuesday",t:"4:15 \u2013 6:15 PM"},{d:"Friday",t:"5:00 \u2013 7:00 PM",effectiveFrom:"2026-11-27"},{d:"Saturday",t:"1:00 \u2013 3:00 PM"},{d:"Sunday",t:"3:00 \u2013 5:00 PM"}],
-  "young-fermats-algebra-ignite":  [{d:"Wednesday",t:"4:15 \u2013 6:15 PM"},{d:"Thursday",t:"5:00 \u2013 7:00 PM"},{d:"Saturday",t:"3:00 \u2013 5:00 PM",effectiveFrom:"2026-10-27"},{d:"Sunday",t:"1:00 \u2013 3:00 PM"}],
+  "little-newtons":                [{d:"Tuesday",t:"3:15 \u2013 4:15 PM"},{d:"Wednesday",t:"3:15 \u2013 4:15 PM"},{d:"Saturday",t:"10:00 \u2013 11:00 AM",effectiveFrom:"2026-11-28",previousTime:"11:30 AM \u2013 12:30 PM",effectiveUntil:"2026-12-19"},{d:"Saturday",t:"9:00 \u2013 10:00 AM",effectiveFrom:"2026-12-19"},{d:"Sunday",t:"10:00 \u2013 11:00 AM",effectiveUntil:"2026-12-19"},{d:"Sunday",t:"9:00 \u2013 10:00 AM",effectiveFrom:"2026-12-19"},{d:"Friday",t:"3:15 \u2013 4:15 PM",effectiveFrom:"2026-10-30",effectiveUntil:"2026-11-27"}],
+  "kid-einsteins":                 [{d:"Monday",t:"3:30 \u2013 5:00 PM"},{d:"Thursday",t:"3:30 \u2013 5:00 PM"},{d:"Saturday",t:"11:00 AM \u2013 12:30 PM",effectiveFrom:"2026-11-28",previousTime:"10:00 \u2013 11:30 AM",effectiveUntil:"2026-12-19"},{d:"Saturday",t:"10:00 \u2013 11:30 AM",effectiveFrom:"2026-12-19"},{d:"Sunday",t:"11:00 AM \u2013 12:30 PM",effectiveUntil:"2026-12-19"},{d:"Sunday",t:"10:00 \u2013 11:30 AM",effectiveFrom:"2026-12-19"},{d:"Friday",t:"4:15 \u2013 5:45 PM",effectiveFrom:"2026-10-30",effectiveUntil:"2026-11-27"},{d:"Friday",t:"3:30 \u2013 5:00 PM",effectiveFrom:"2026-11-27"}],
+  "young-fermats-prealgebra":      [{d:"Monday",t:"5:00 \u2013 7:00 PM"},{d:"Tuesday",t:"4:15 \u2013 6:15 PM"},{d:"Friday",t:"5:00 \u2013 7:00 PM",effectiveFrom:"2026-11-27"},{d:"Saturday",t:"1:00 \u2013 3:00 PM",effectiveUntil:"2026-12-19"},{d:"Saturday",t:"2:30 \u2013 4:30 PM",effectiveFrom:"2026-12-19"},{d:"Sunday",t:"3:00 \u2013 5:00 PM",effectiveUntil:"2026-12-19"},{d:"Sunday",t:"2:30 \u2013 4:30 PM",effectiveFrom:"2026-12-19"}],
+  "young-fermats-algebra-ignite":  [{d:"Wednesday",t:"4:15 \u2013 6:15 PM"},{d:"Thursday",t:"5:00 \u2013 7:00 PM"},{d:"Saturday",t:"3:00 \u2013 5:00 PM",effectiveFrom:"2026-10-27",effectiveUntil:"2026-12-19"},{d:"Saturday",t:"12:30 \u2013 2:30 PM",effectiveFrom:"2026-12-19"},{d:"Sunday",t:"1:00 \u2013 3:00 PM",effectiveUntil:"2026-12-19"},{d:"Sunday",t:"12:30 \u2013 2:30 PM",effectiveFrom:"2026-12-19"}],
 
   "regents-geometry":              [],
   "young-fermats-geometry":        [{d:"Monday",t:"7:00 \u2013 9:00 PM"}],
   "young-fermats-algebra-ii":      [{d:"Tuesday",t:"6:15 \u2013 8:15 PM"}],
-  "shsat-prep":                    [{d:"Saturday",t:"5:00 \u2013 7:00 PM",effectiveFrom:"2026-10-27",previousTime:"3:00 \u2013 5:00 PM"}],
-  "sat-math":                      [{d:"Sunday",t:"5:00 \u2013 7:00 PM",effectiveFrom:"2026-11-01"}],
+  "shsat-prep":                    [{d:"Saturday",t:"5:00 \u2013 7:00 PM",effectiveFrom:"2026-10-27",previousTime:"3:00 \u2013 5:00 PM",effectiveUntil:"2026-12-19"},{d:"Saturday",t:"4:30 \u2013 6:30 PM",effectiveFrom:"2026-12-19"}],
+  "sat-math":                      [{d:"Sunday",t:"5:00 \u2013 7:00 PM",effectiveFrom:"2026-11-01",effectiveUntil:"2026-12-19"},{d:"Sunday",t:"4:30 \u2013 6:30 PM",effectiveFrom:"2026-12-19"}],
   "pre-calculus":                  [{d:"Friday",t:"5:45 \u2013 7:45 PM",effectiveFrom:"2026-10-30",previousTime:"6:00 \u2013 8:00 PM",effectiveUntil:"2026-11-27"},{d:"Friday",t:"7:00 \u2013 9:00 PM",effectiveFrom:"2026-11-27"}],
   "ap-calculus":                   [{d:"Thursday",t:"7:00 \u2013 9:00 PM"}],
   "ap-statistics":                 [{d:"Wednesday",t:"6:15 \u2013 8:15 PM"}]
