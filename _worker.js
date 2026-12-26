@@ -2145,7 +2145,9 @@ var worker_default = {
       "/posts/little-newtons-class-18-two-digit-subtraction-regrouping": "/posts/little-newtons-two-digit-subtraction-with-regrouping",
       "/posts/little-newtons-class-18-two-digit-subtraction-regrouping.html": "/posts/little-newtons-two-digit-subtraction-with-regrouping",
       "/posts/little-newtons-class-20-place-value-to-1000": "/posts/little-newtons-place-value-to-1000-hundreds-tens-ones",
-      "/posts/little-newtons-class-20-place-value-to-1000.html": "/posts/little-newtons-place-value-to-1000-hundreds-tens-ones"
+      "/posts/little-newtons-class-20-place-value-to-1000.html": "/posts/little-newtons-place-value-to-1000-hundreds-tens-ones",
+      "/posts/little-newtons-class-21-comparing-ordering-three-digit-numbers": "/posts/little-newtons-comparing-ordering-three-digit-numbers",
+      "/posts/little-newtons-class-21-comparing-ordering-three-digit-numbers.html": "/posts/little-newtons-comparing-ordering-three-digit-numbers"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
