@@ -2147,7 +2147,9 @@ var worker_default = {
       "/posts/little-newtons-class-20-place-value-to-1000": "/posts/little-newtons-place-value-to-1000-hundreds-tens-ones",
       "/posts/little-newtons-class-20-place-value-to-1000.html": "/posts/little-newtons-place-value-to-1000-hundreds-tens-ones",
       "/posts/little-newtons-class-21-comparing-ordering-three-digit-numbers": "/posts/little-newtons-comparing-ordering-three-digit-numbers",
-      "/posts/little-newtons-class-21-comparing-ordering-three-digit-numbers.html": "/posts/little-newtons-comparing-ordering-three-digit-numbers"
+      "/posts/little-newtons-class-21-comparing-ordering-three-digit-numbers.html": "/posts/little-newtons-comparing-ordering-three-digit-numbers",
+      "/posts/little-newtons-class-22-measurement-length-weight-capacity": "/posts/little-newtons-measurement-length-weight-capacity",
+      "/posts/little-newtons-class-22-measurement-length-weight-capacity.html": "/posts/little-newtons-measurement-length-weight-capacity"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
