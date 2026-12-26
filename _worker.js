@@ -2130,7 +2130,16 @@ var worker_default = {
       "/posts/shsat-prep-upper-west-side": "/posts/shsat-prep-upper-west-side-complete-2026-guide",
       "/posts/best-math-enrichment-upper-west-side-parents-guide": "/posts/best-math-enrichment-program-nyc",
       "/posts/best-math-enrichment-schools-in-ny-is-somath": "/posts/best-math-enrichment-program-nyc",
-      "/posts/master-nyc-specialized-exams-proven-strategies-for-success": "/posts/master-the-nyc-specialized-exams-proven-success-strategies"
+      "/posts/master-nyc-specialized-exams-proven-strategies-for-success": "/posts/master-the-nyc-specialized-exams-proven-success-strategies",
+      // Replaced Little Newtons lessons, renamed without their old class numbers.
+      "/posts/little-newtons-class-13-two-digit-addition-without-regrouping": "/posts/little-newtons-two-digit-addition-without-regrouping",
+      "/posts/little-newtons-class-13-two-digit-addition-without-regrouping.html": "/posts/little-newtons-two-digit-addition-without-regrouping",
+      "/posts/little-newtons-class-14-two-digit-subtraction-without-regrouping": "/posts/little-newtons-two-digit-subtraction-without-regrouping",
+      "/posts/little-newtons-class-14-two-digit-subtraction-without-regrouping.html": "/posts/little-newtons-two-digit-subtraction-without-regrouping",
+      "/posts/little-newtons-class-15-recognizing-shapes": "/posts/little-newtons-recognizing-shapes",
+      "/posts/little-newtons-class-15-recognizing-shapes.html": "/posts/little-newtons-recognizing-shapes",
+      "/posts/little-newtons-class-16-patterns-sorting-numbers-shapes": "/posts/little-newtons-patterns-sorting-numbers-shapes",
+      "/posts/little-newtons-class-16-patterns-sorting-numbers-shapes.html": "/posts/little-newtons-patterns-sorting-numbers-shapes"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
