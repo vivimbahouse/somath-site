@@ -1455,6 +1455,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.schoolofmath.us/posts/little-newtons-class-16-equal-parts-halves-thirds-fourths</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.schoolofmath.us/posts/little-newtons-class-15-function-machines-input-output-tables</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1591,7 +1597,7 @@
   <url><loc>https://www.schoolofmath.us/posts/2025-amc-10b-problems-solutions-theory</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.schoolofmath.us/amc-10-prep-nyc</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.schoolofmath.us/posts/kid-einsteins-class-16-factors-multiples-divisibility-rules</loc><lastmod>2026-10-17</lastmod></url>
-<url><loc>https://www.schoolofmath.us/posts/little-newtons-class-16-patterns-sorting-numbers-shapes</loc><lastmod>2026-10-17</lastmod></url>
+<url><loc>https://www.schoolofmath.us/posts/little-newtons-class-16-patterns-sorting-numbers-shapes</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/algebra-1-class-16-absolute-value-equations-inequalities</loc><lastmod>2026-10-18</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/pre-algebra-class-16-word-problems-one-two-step-equations</loc><lastmod>2026-10-18</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/algebra-2-class-15-radical-expressions-rational-exponents</loc><lastmod>2026-10-20</lastmod></url>
