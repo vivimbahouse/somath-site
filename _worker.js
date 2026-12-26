@@ -2139,7 +2139,9 @@ var worker_default = {
       "/posts/little-newtons-class-15-recognizing-shapes": "/posts/little-newtons-recognizing-shapes",
       "/posts/little-newtons-class-15-recognizing-shapes.html": "/posts/little-newtons-recognizing-shapes",
       "/posts/little-newtons-class-16-patterns-sorting-numbers-shapes": "/posts/little-newtons-patterns-sorting-numbers-shapes",
-      "/posts/little-newtons-class-16-patterns-sorting-numbers-shapes.html": "/posts/little-newtons-patterns-sorting-numbers-shapes"
+      "/posts/little-newtons-class-16-patterns-sorting-numbers-shapes.html": "/posts/little-newtons-patterns-sorting-numbers-shapes",
+      "/posts/little-newtons-class-17-two-digit-addition-regrouping": "/posts/little-newtons-two-digit-addition-with-regrouping",
+      "/posts/little-newtons-class-17-two-digit-addition-regrouping.html": "/posts/little-newtons-two-digit-addition-with-regrouping"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
