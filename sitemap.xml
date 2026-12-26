@@ -1455,6 +1455,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.schoolofmath.us/posts/little-newtons-class-15-function-machines-input-output-tables</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.schoolofmath.us/posts/little-newtons-class-14-number-sequences-missing-terms-rules</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1576,7 +1582,7 @@
 <url><loc>https://www.schoolofmath.us/posts/pre-algebra-class-14-one-step-equations-multiplication-division</loc><lastmod>2026-10-03</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/algebra-ignite-class-14-quadratic-equations-solving-by-factoring</loc><lastmod>2026-10-03</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/algebra-2-class-14-rational-equations-extraneous-roots</loc><lastmod>2026-10-06</lastmod></url>
-<url><loc>https://www.schoolofmath.us/posts/ap-statistics-2027-exam-course-changes</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-calculus-prerequisites-5-questions</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-precalculus-2027-exam-topics-study-guide</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-statistics-confidence-intervals-vs-hypothesis-tests</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-calculus-related-rates-worked-examples</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-calculus-bc-series-convergence-tests</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/little-newtons-class-15-recognizing-shapes</loc><lastmod>2026-10-10</lastmod></url>
+<url><loc>https://www.schoolofmath.us/posts/ap-statistics-2027-exam-course-changes</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-calculus-prerequisites-5-questions</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-precalculus-2027-exam-topics-study-guide</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-statistics-confidence-intervals-vs-hypothesis-tests</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-calculus-related-rates-worked-examples</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/ap-calculus-bc-series-convergence-tests</loc><lastmod>2026-10-06</lastmod></url><url><loc>https://www.schoolofmath.us/posts/little-newtons-class-15-recognizing-shapes</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/kid-einsteins-class-15-two-step-word-problems-four-operations</loc><lastmod>2026-10-10</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/pre-algebra-class-15-two-step-equations</loc><lastmod>2026-10-10</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/algebra-1-class-15-functions-domain-range-notation</loc><lastmod>2026-10-10</lastmod></url>
