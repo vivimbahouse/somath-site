@@ -1455,6 +1455,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.schoolofmath.us/posts/little-newtons-class-18-comparing-fractions-building-wholes-sharing-equally</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.schoolofmath.us/posts/little-newtons-class-17-fraction-models-collections-number-lines</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1614,7 +1620,7 @@
 <url><loc>https://www.schoolofmath.us/posts/algebra-1-class-17-factoring-trinomials</loc><lastmod>2026-10-25</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/algebra-2-class-17-exponential-functions-growth-decay-graphs</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/algebra-2-class-16-radical-equations-extraneous-solutions</loc><lastmod>2026-10-27</lastmod></url>
-<url><loc>https://www.schoolofmath.us/posts/little-newtons-class-18-two-digit-subtraction-regrouping</loc><lastmod>2026-10-28</lastmod></url>
+<url><loc>https://www.schoolofmath.us/posts/little-newtons-two-digit-subtraction-with-regrouping</loc><lastmod>2026-10-28</lastmod></url>
 <url><loc>https://www.schoolofmath.us/chemistry</loc><lastmod>2026-10-29</lastmod></url>
 <url><loc>https://www.schoolofmath.us/chemistry/ap-chemistry-atomic-structure-and-properties</loc><lastmod>2026-10-29</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/kid-einsteins-class-18-long-division-two-digit-divisors</loc><lastmod>2026-11-01</lastmod></url>
