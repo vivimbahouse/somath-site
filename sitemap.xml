@@ -1,5 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.schoolofmath.us/posts/kid-einsteins-class-1-place-value-expanded-form-number-representation</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url><loc>https://www.schoolofmath.us/posts/regents-algebra-1-january-2020-part-1-answers</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://www.schoolofmath.us/posts/regents-algebra-1-january-2020-part-2-answers</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://www.schoolofmath.us/posts/regents-algebra-1-january-2020-part-3-answers</loc><lastmod>2026-12-24</lastmod></url>
@@ -1640,7 +1646,7 @@
 <url><loc>https://www.schoolofmath.us/posts/kid-einsteins-class-15-two-step-word-problems-four-operations</loc><lastmod>2026-10-10</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/pre-algebra-class-15-two-step-equations</loc><lastmod>2026-10-10</lastmod></url>
 <url><loc>https://www.schoolofmath.us/posts/algebra-1-class-15-functions-domain-range-notation</loc><lastmod>2026-10-10</lastmod></url>
-<url><loc>https://www.schoolofmath.us/posts/kid-einsteins-class-1-multiplication-facts-2-5-10</loc><lastmod>2026-10-10</lastmod></url>
+<url><loc>https://www.schoolofmath.us/posts/kid-einsteins-multiplication-facts-2-5-10</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://www.schoolofmath.us/posts/2025-amc-10a-problems-solutions-theory</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.schoolofmath.us/posts/2025-amc-10b-problems-solutions-theory</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.schoolofmath.us/amc-10-prep-nyc</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
