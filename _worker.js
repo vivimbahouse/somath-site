@@ -2151,7 +2151,9 @@ var worker_default = {
       "/posts/little-newtons-class-22-measurement-length-weight-capacity": "/posts/little-newtons-measurement-length-weight-capacity",
       "/posts/little-newtons-class-22-measurement-length-weight-capacity.html": "/posts/little-newtons-measurement-length-weight-capacity",
       "/posts/little-newtons-class-23-telling-time": "/posts/little-newtons-telling-time",
-      "/posts/little-newtons-class-23-telling-time.html": "/posts/little-newtons-telling-time"
+      "/posts/little-newtons-class-23-telling-time.html": "/posts/little-newtons-telling-time",
+      "/posts/little-newtons-class-24-even-and-odd-numbers": "/posts/little-newtons-even-and-odd-numbers",
+      "/posts/little-newtons-class-24-even-and-odd-numbers.html": "/posts/little-newtons-even-and-odd-numbers"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
