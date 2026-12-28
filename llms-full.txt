@@ -4,6 +4,10 @@
 
 For the curated overview, see [llms.txt](https://www.schoolofmath.us/llms.txt).
 
+## College admissions and math scholarships
+
+- [10 Ways to Use Mathematics to Improve College Admissions and Scholarship Opportunities](https://www.schoolofmath.us/posts/math-college-admissions-merit-scholarships): Plan math courses, AMC and AIME preparation, SAT targets and research from grades 1–12. Compare 2027 merit scholarships with worked examples for NYC families.
+
 ## January 2020 Algebra I Regents practice in NYC
 
 - [January 2020 Algebra 1 Regents Part I: Multiple-Choice Answers](https://www.schoolofmath.us/posts/regents-algebra-1-january-2020-part-1-answers): Practice 24 multiple-choice questions on exponential models, factoring, functions and statistics. Check each answer with a worked solution.
