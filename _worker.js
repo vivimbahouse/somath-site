@@ -2157,7 +2157,9 @@ var worker_default = {
       "/posts/kid-einsteins-class-1-multiplication-facts-2-5-10": "/posts/kid-einsteins-multiplication-facts-2-5-10",
       "/posts/kid-einsteins-class-1-multiplication-facts-2-5-10.html": "/posts/kid-einsteins-multiplication-facts-2-5-10",
       "/posts/kid-einsteins-class-12-subtracting-fractions-like-denominators": "/posts/kid-einsteins-subtracting-fractions-like-denominators",
-      "/posts/kid-einsteins-class-12-subtracting-fractions-like-denominators.html": "/posts/kid-einsteins-subtracting-fractions-like-denominators"
+      "/posts/kid-einsteins-class-12-subtracting-fractions-like-denominators.html": "/posts/kid-einsteins-subtracting-fractions-like-denominators",
+      "/posts/kid-einsteins-class-13-decimals-tenths-hundredths": "/posts/kid-einsteins-decimals-tenths-hundredths",
+      "/posts/kid-einsteins-class-13-decimals-tenths-hundredths.html": "/posts/kid-einsteins-decimals-tenths-hundredths"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
