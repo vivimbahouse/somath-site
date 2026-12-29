@@ -2155,7 +2155,9 @@ var worker_default = {
       "/posts/little-newtons-class-24-even-and-odd-numbers": "/posts/little-newtons-even-and-odd-numbers",
       "/posts/little-newtons-class-24-even-and-odd-numbers.html": "/posts/little-newtons-even-and-odd-numbers",
       "/posts/kid-einsteins-class-1-multiplication-facts-2-5-10": "/posts/kid-einsteins-multiplication-facts-2-5-10",
-      "/posts/kid-einsteins-class-1-multiplication-facts-2-5-10.html": "/posts/kid-einsteins-multiplication-facts-2-5-10"
+      "/posts/kid-einsteins-class-1-multiplication-facts-2-5-10.html": "/posts/kid-einsteins-multiplication-facts-2-5-10",
+      "/posts/kid-einsteins-class-12-subtracting-fractions-like-denominators": "/posts/kid-einsteins-subtracting-fractions-like-denominators",
+      "/posts/kid-einsteins-class-12-subtracting-fractions-like-denominators.html": "/posts/kid-einsteins-subtracting-fractions-like-denominators"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
