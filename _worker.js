@@ -2161,7 +2161,9 @@ var worker_default = {
       "/posts/kid-einsteins-class-13-decimals-tenths-hundredths": "/posts/kid-einsteins-decimals-tenths-hundredths",
       "/posts/kid-einsteins-class-13-decimals-tenths-hundredths.html": "/posts/kid-einsteins-decimals-tenths-hundredths",
       "/posts/kid-einsteins-class-14-area-perimeter-word-problems": "/posts/kid-einsteins-area-perimeter-word-problems",
-      "/posts/kid-einsteins-class-14-area-perimeter-word-problems.html": "/posts/kid-einsteins-area-perimeter-word-problems"
+      "/posts/kid-einsteins-class-14-area-perimeter-word-problems.html": "/posts/kid-einsteins-area-perimeter-word-problems",
+      "/posts/kid-einsteins-class-15-two-step-word-problems-four-operations": "/posts/kid-einsteins-two-step-word-problems-four-operations",
+      "/posts/kid-einsteins-class-15-two-step-word-problems-four-operations.html": "/posts/kid-einsteins-two-step-word-problems-four-operations"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
