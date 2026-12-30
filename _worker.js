@@ -2167,7 +2167,9 @@ var worker_default = {
       "/posts/kid-einsteins-class-16-factors-multiples-divisibility-rules": "/posts/kid-einsteins-factors-multiples-divisibility-rules",
       "/posts/kid-einsteins-class-16-factors-multiples-divisibility-rules.html": "/posts/kid-einsteins-factors-multiples-divisibility-rules",
       "/posts/kid-einsteins-class-17-long-division-remainders": "/posts/kid-einsteins-long-division-remainders",
-      "/posts/kid-einsteins-class-17-long-division-remainders.html": "/posts/kid-einsteins-long-division-remainders"
+      "/posts/kid-einsteins-class-17-long-division-remainders.html": "/posts/kid-einsteins-long-division-remainders",
+      "/posts/kid-einsteins-class-18-long-division-two-digit-divisors": "/posts/kid-einsteins-long-division-two-digit-divisors",
+      "/posts/kid-einsteins-class-18-long-division-two-digit-divisors.html": "/posts/kid-einsteins-long-division-two-digit-divisors"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
