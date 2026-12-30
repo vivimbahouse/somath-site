@@ -2169,7 +2169,9 @@ var worker_default = {
       "/posts/kid-einsteins-class-17-long-division-remainders": "/posts/kid-einsteins-long-division-remainders",
       "/posts/kid-einsteins-class-17-long-division-remainders.html": "/posts/kid-einsteins-long-division-remainders",
       "/posts/kid-einsteins-class-18-long-division-two-digit-divisors": "/posts/kid-einsteins-long-division-two-digit-divisors",
-      "/posts/kid-einsteins-class-18-long-division-two-digit-divisors.html": "/posts/kid-einsteins-long-division-two-digit-divisors"
+      "/posts/kid-einsteins-class-18-long-division-two-digit-divisors.html": "/posts/kid-einsteins-long-division-two-digit-divisors",
+      "/posts/kid-einsteins-class-20-multiplying-fractions-whole-numbers-fractions": "/posts/kid-einsteins-multiplying-fractions-whole-numbers-fractions",
+      "/posts/kid-einsteins-class-20-multiplying-fractions-whole-numbers-fractions.html": "/posts/kid-einsteins-multiplying-fractions-whole-numbers-fractions"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
