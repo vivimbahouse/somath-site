@@ -2175,7 +2175,9 @@ var worker_default = {
       "/posts/kid-einsteins-class-21-dividing-fractions-keep-change-flip": "/posts/kid-einsteins-dividing-fractions-keep-change-flip",
       "/posts/kid-einsteins-class-21-dividing-fractions-keep-change-flip.html": "/posts/kid-einsteins-dividing-fractions-keep-change-flip",
       "/posts/kid-einsteins-class-22-decimals-place-value-comparing-four-operations": "/posts/kid-einsteins-decimals-place-value-comparing-four-operations",
-      "/posts/kid-einsteins-class-22-decimals-place-value-comparing-four-operations.html": "/posts/kid-einsteins-decimals-place-value-comparing-four-operations"
+      "/posts/kid-einsteins-class-22-decimals-place-value-comparing-four-operations.html": "/posts/kid-einsteins-decimals-place-value-comparing-four-operations",
+      "/posts/kid-einsteins-class-23-ratios-and-rates-unit-prices-and-recipes": "/posts/kid-einsteins-ratios-and-rates-unit-prices-and-recipes",
+      "/posts/kid-einsteins-class-23-ratios-and-rates-unit-prices-and-recipes.html": "/posts/kid-einsteins-ratios-and-rates-unit-prices-and-recipes"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
