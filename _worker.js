@@ -2177,7 +2177,9 @@ var worker_default = {
       "/posts/kid-einsteins-class-22-decimals-place-value-comparing-four-operations": "/posts/kid-einsteins-decimals-place-value-comparing-four-operations",
       "/posts/kid-einsteins-class-22-decimals-place-value-comparing-four-operations.html": "/posts/kid-einsteins-decimals-place-value-comparing-four-operations",
       "/posts/kid-einsteins-class-23-ratios-and-rates-unit-prices-and-recipes": "/posts/kid-einsteins-ratios-and-rates-unit-prices-and-recipes",
-      "/posts/kid-einsteins-class-23-ratios-and-rates-unit-prices-and-recipes.html": "/posts/kid-einsteins-ratios-and-rates-unit-prices-and-recipes"
+      "/posts/kid-einsteins-class-23-ratios-and-rates-unit-prices-and-recipes.html": "/posts/kid-einsteins-ratios-and-rates-unit-prices-and-recipes",
+      "/posts/pre-algebra-class-2-multiplying-dividing-integers": "/posts/pre-algebra-class-3-multiplying-dividing-integers",
+      "/posts/pre-algebra-class-2-multiplying-dividing-integers.html": "/posts/pre-algebra-class-3-multiplying-dividing-integers"
     };
     if (CONSOLIDATED_POST_REDIRECTS[url.pathname]) {
       return Response.redirect(`https://www.schoolofmath.us${CONSOLIDATED_POST_REDIRECTS[url.pathname]}`, 301);
